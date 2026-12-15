@@ -47,8 +47,9 @@ was not changed - just the enforcement)
 			<release version="5.10.237" launch="2025-06-25" eol="2026-10-01"/>
 			<release version="5.10.240" launch="2025-09-24" eol="2027-01-01"/>
 			<release version="5.10.246" launch="2025-12-10" eol="2027-04-01"/>
-			<release version="5.10.252" launch="2026-04-25" eol="2027-08-01"/>
-			<release version="5.10.257" launch="2026-07-24" eol="2027-11-01"/>
+			<release version="5.10.252" launch="2026-04-25" eol="2027-07-01"/>
+			<release version="5.10.257" launch="2026-07-24" eol="2027-07-01"/>
+			<release version="5.10.269" launch="2026-10-28" eol="2027-07-01"/>
 		</lts-versions>
 	</branch>
 
@@ -68,8 +69,9 @@ was not changed - just the enforcement)
 			<release version="5.10.238" launch="2025-07-24" eol="2026-11-01"/>
 			<release version="5.10.243" launch="2025-10-27" eol="2027-02-01"/>
 			<release version="5.10.246" launch="2026-01-26" eol="2027-05-01"/>
-			<release version="5.10.252" launch="2026-04-23" eol="2027-08-01"/>
-			<release version="5.10.257" launch="2026-07-24" eol="2027-11-01"/>
+			<release version="5.10.252" launch="2026-04-23" eol="2027-07-01"/>
+			<release version="5.10.257" launch="2026-07-24" eol="2027-07-01"/>
+			<release version="5.10.269" launch="2026-10-27" eol="2027-07-01"/>
 		</lts-versions>
 	</branch>
 
@@ -92,6 +94,7 @@ was not changed - just the enforcement)
 			<release version="5.15.197" launch="2026-03-10" eol="2027-07-01"/>
 			<release version="5.15.206" launch="2026-06-16" eol="2027-10-01"/>
 			<release version="5.15.211" launch="2026-09-10" eol="2028-01-01"/>
+			<release version="5.15.223" launch="2026-12-09" eol="2028-04-01"/>
 		</lts-versions>
 	</branch>
 
@@ -115,6 +118,7 @@ was not changed - just the enforcement)
 			<release version="5.15.196" launch="2026-01-12" eol="2027-05-01"/>
 			<release version="5.15.202" launch="2026-04-10" eol="2027-08-01"/>
 			<release version="5.15.208" launch="2026-07-10" eol="2027-11-01"/>
+			<release version="5.15.216" launch="2026-10-09" eol="2028-02-01"/>
 		</lts-versions>
 	</branch>
 
@@ -143,6 +147,7 @@ was not changed - just the enforcement)
 			<release version="6.1.162" launch="2026-03-10" eol="2027-07-01"/>
 			<release version="6.1.172" launch="2026-06-24" eol="2027-10-01"/>
 			<release version="6.1.176" launch="2026-09-24" eol="2028-01-01"/>
+			<release version="6.1.182" launch="2026-12-09" eol="2028-04-01"/>
 		</lts-versions>
 	</branch>
 
@@ -178,12 +183,14 @@ was not changed - just the enforcement)
 			<release version="6.12.69" launch="2026-03-25" eol="2027-07-01"/>
 			<release version="6.12.81" launch="2026-06-24" eol="2027-10-01"/>
 			<release version="6.12.92" launch="2026-09-29" eol="2028-01-01"/>
+			<release version="6.12.97" launch="2026-12-10" eol="2028-04-01"/>
 		</lts-versions>
 	</branch>
 	<branch name="android17-6.18" min_android_release="17" version="6.18" launch="2025-11-30" eol="2030-07-01">
 		<lts-versions>
 			<release version="6.18.21" launch="2026-06-18" eol="2027-10-01"/>
 			<release version="6.18.32" launch="2026-09-10" eol="2028-01-01"/>
+			<release version="6.18.39" launch="2026-12-11" eol="2028-04-01"/>
 		</lts-versions>
 	</branch>
 </kernels>
